@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "872806014761",
+    "project_id": "dir-la-chaine-fbc64",
+    "storage_bucket": "dir-la-chaine-fbc64.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:872806014761:android:07470448f3ce2249d8a138",
+        "android_client_info": {
+          "package_name": "lachaine.dir.mohamed"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "872806014761-tjlu6ft1qdqbng6k3fe8ft8iid0serk4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCs2c401p73SsLa9yidZL9BN56LcdaqJsE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "872806014761-tjlu6ft1qdqbng6k3fe8ft8iid0serk4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
